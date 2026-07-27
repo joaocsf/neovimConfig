@@ -178,11 +178,6 @@ local plugins = {
   'nvim-lua/plenary.nvim',
 
   {
-    'ThePrimeagen/harpoon',
-    config = conf 'harpoon'
-  },
-
-  {
     'sindrets/diffview.nvim',
     dependencies = 'nvim-lua/plenary.nvim',
     config = conf 'diffview'

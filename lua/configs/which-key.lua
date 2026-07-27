@@ -67,7 +67,6 @@ if ok then
   wk.add {
     { "<leader>f", group = "Find" },
     { "<leader>g", group = "Git" },
-    { "<leader>h", group = "Harpoon" },
     { "<leader>l", group = "LSP" },
     { "<leader>r", group = "Rest" },
     { "<leader>s", group = "Search" },
