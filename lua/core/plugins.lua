@@ -331,6 +331,11 @@ local plugins = {
     version = '*',
     config = conf 'mini'
   },
+
+  {
+    'saghen/blink.indent',
+    config = conf 'blink-indent'
+  }
 }
 
 local opts = {}
