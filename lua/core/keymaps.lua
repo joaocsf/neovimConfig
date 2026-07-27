@@ -53,7 +53,8 @@ if ok_snacks then
   map('n', '<leader>qa', snacks.bufdelete.all,              { desc = 'Close all buffers' })
 end
 
-map('n', '<leader>bc', '<cmd> let @+ = expand(\'%\')<cr>', { desc = 'Copy buffer file path' })
+map('n', '<leader>bc', '<cmd> let @+ = expand(\'%:.\') . \':\' . getpos(\'.\')[1] <cr>',
+  { desc = 'Copy buffer file path' })
 
 -- Smart Splits
 -- Better window navigation
