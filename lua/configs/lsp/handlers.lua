@@ -106,7 +106,7 @@ M.on_attach = function(client, bufnr)
   map('n', 'gD', function()
     vim.lsp.buf.declaration()
   end, { desc = 'Declaration of current symbol', buffer = bufnr })
-  map('n', 'gI', function()
+  map('n', 'gi', function()
     if ok_telescope then
       telescope.lsp_implementations { show_line = false }
     else
@@ -136,7 +136,6 @@ M.on_attach = function(client, bufnr)
   map('n', '<leader>wl', function()
     print(vim.inspect(vim.lsp.buf.list_workspace_folders()))
   end, { desc = 'List Workspaces', buffer = bufnr })
-
   map('n', '[d', function()
     vim.diagnostic.jump { count = -1 }
   end, { desc = 'Previous diagnostic', buffer = bufnr })
