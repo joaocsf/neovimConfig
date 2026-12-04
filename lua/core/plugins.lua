@@ -103,7 +103,11 @@ local plugins = {
     config = conf 'nvim-surround',
   },
 
-  'mrjones2014/smart-splits.nvim',
+  {
+    'smart-splits-nvim/smart-splits.nvim',
+    dependencies = { 'smart-splits-nvim/backend-tmux', main = 'smart-splits-backend-tmux' },
+    config = conf 'smart-splits'
+  },
 
   {
     'windwp/nvim-autopairs',
