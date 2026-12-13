@@ -19,6 +19,14 @@ vim.g.mapleader = ' '
 -- Select last pasted text
 map('n', 'gV', '`[v`]$')
 
+-- Multicursor
+map('n', 'dQ', function()
+    local mc_ns = vim.api.nvim_create_namespace('nvim.multicursor')
+    vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
+  end,
+  { silent = true, noremap = true, desc = 'Stop' }
+)
+
 -- Trouble
 map('n', '<leader>xx', '<cmd>TroubleToggle<cr>',
   { silent = true, noremap = true, desc = 'Trouble Toggle' }
